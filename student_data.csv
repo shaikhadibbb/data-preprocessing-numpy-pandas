@@ -1,0 +1,31 @@
+student_id,name,gender,math_score,science_score,english_score,attendance,exam_date
+1,Aarav Sharma,Male,85,90,78,92.5,2025-03-15
+2,Priya Patel,Female,72,68,81,88.3,2025-03-15
+3,Rahul Verma,Male,91,85,88,95.1,15-03-2025
+4,Sneha Gupta,Female,,76,82,67.2,2025-03-15
+5,Amit Kumar,Male,65,71,69,78.4,2025-03-15
+6,Neha Singh,Female,78,82,90,91.0,2025/03/15
+7,Vikram Joshi,Male,88,94,85,96.3,2025-03-15
+8,Pooja Reddy,Female,55,60,72,62.5,2025-03-15
+9,Karan Mehta,Male,93,89,,94.7,2025-03-15
+10,Ananya Iyer,Female,76,73,80,85.6,2025-03-15
+11,Rohit Das,Male,42,55,48,58.9,2025-03-15
+12,Divya Nair,Female,81,78,86,89.2,March 15 2025
+13,Suresh Yadav,Male,69,,75,73.1,2025-03-15
+14,Meera Jain,Female,87,91,83,90.8,2025-03-15
+15,Arjun Mishra,Male,95,97,92,97.5,2025-03-15
+16,Ritu Saxena,Female,73,70,77,82.4,2025-03-15
+17,Deepak Tiwari,Male,58,62,55,65.3,2025-03-15
+18,Kavita Sharma,Female,82,80,88,87.9,2025-03-15
+19,Manish Pandey,Male,77,74,71,79.6,2025-03-15
+20,Sonal Agarwal,Female,90,86,91,93.2,2025-03-15
+21,Rajesh Khanna,Male,64,68,60,70.1,2025-03-15
+22,Priyanka Chopra,Female,85,90,78,92.5,2025-03-15
+23,Anil Kumar,Male,150,85,88,95.1,2025-03-15
+24,Sunita Devi,Female,71,76,82,67.2,2025-03-15
+25,Mohit Sharma,Male,65,71,69,78.4,2025-03-15
+26,Neha Singh,Female,78,82,90,91.0,2025-03-15
+27,Vikram Joshi,Male,88,94,85,96.3,2025-03-15
+28,Pooja Reddy,Female,55,60,72,62.5,2025-03-15
+29,Karan Mehta,Male,93,89,,94.7,2025-03-15
+30,Ananya Iyer,Female,76,73,80,85.6,2025-03-15
